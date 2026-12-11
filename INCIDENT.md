@@ -26,7 +26,7 @@ Prevent: Run the tests before committing changes.
 
 \## Fault 2: Incorrect uptime calculation
 
-x	
+
 
 Symptom: The uptime was 133.3% instead of 75%.
 
@@ -41,4 +41,32 @@ Fix: I corrected the order of the arguments in linkwatch.py.
 
 
 Prevent: Run tests to check that the uptime percentage is calculated correctly.
+
+
+
+
+
+
+
+
+
+\## Fault 3: Incorrect Docker Compose port format
+
+
+
+Symptom: The port mapping was written as a single string.
+
+
+
+Cause: Docker Compose requires the ports to be written as a list.
+
+
+
+Fix: I changed the port mapping to a list in compose.yaml.
+
+
+
+Prevent: Use docker compose config to check the configuration before deployment.
+
+
 
