@@ -96,3 +96,29 @@ Fix: I moved ARG SEED=11 above the LABEL instruction in the Dockerfile.
 
 Prevent: Check that build arguments are defined before they are used.
 
+
+
+
+
+
+
+
+
+\## Fault 5: Jenkins ignores failed tests
+
+
+
+Symptom: The pipeline could report success even when tests failed.
+
+
+
+Cause: The test command contained || true, which ignored test failures.
+
+
+
+Fix: I removed || true from the test command in Jenkinsfile.
+
+
+
+Prevent: Check that the pipeline fails when a test fails.
+
