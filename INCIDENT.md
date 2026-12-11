@@ -182,5 +182,35 @@ Fix: I changed the creates path in ansible/site.yml.
 
 Prevent: Make sure the creates path matches the actual output file location.
 
+
+
+
+
+
+
+
+
+
+
+
+
+\## Fault 8: Incorrect Jenkins stage order
+
+
+
+Symptom: The pipeline was configured to build the Docker image before running the tests.
+
+
+
+Cause: The Build image stage was placed before the Test stage.
+
+
+
+Fix: I moved the Test stage before the Build image stage in Jenkinsfile.
+
+
+
+Prevent: Make sure tests pass before building the Docker image.
+
 &#x09;
 
