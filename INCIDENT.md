@@ -122,3 +122,37 @@ Fix: I removed || true from the test command in Jenkinsfile.
 
 Prevent: Check that the pipeline fails when a test fails.
 
+
+
+
+
+
+
+
+
+
+
+
+
+\## Fault 6: Missing checkout step
+
+
+
+Symptom: The GitHub Actions test job could not access the repository files.
+
+
+
+Cause: The checkout step was missing from the test job.
+
+
+
+Fix: I added actions/checkout@v5 to the test job in ci.yml.
+
+
+
+Prevent: Check that each job downloads the required repository files before running tests.
+
+
+
+&#x09;
+
