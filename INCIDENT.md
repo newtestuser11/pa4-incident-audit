@@ -154,5 +154,33 @@ Prevent: Check that each job downloads the required repository files before runn
 
 
 
+
+
+
+
+
+
+
+
+
+
+\## Fault 7: Incorrect Ansible file path
+
+
+
+Symptom: Ansible could start the service repeatedly.
+
+
+
+Cause: The creates parameter checked the wrong file location.
+
+
+
+Fix: I changed the creates path in ansible/site.yml.
+
+
+
+Prevent: Make sure the creates path matches the actual output file location.
+
 &#x09;
 
