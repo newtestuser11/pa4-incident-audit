@@ -70,3 +70,29 @@ Prevent: Use docker compose config to check the configuration before deployment.
 
 
 
+
+
+
+
+
+
+
+
+\## Fault 4: Incorrect SEED argument order
+
+
+
+Symptom: The SEED value was used before it was defined.
+
+
+
+Cause: The LABEL instruction was placed before the ARG instruction.
+
+
+
+Fix: I moved ARG SEED=11 above the LABEL instruction in the Dockerfile.
+
+
+
+Prevent: Check that build arguments are defined before they are used.
+
