@@ -212,5 +212,33 @@ Fix: I moved the Test stage before the Build image stage in Jenkinsfile.
 
 Prevent: Make sure tests pass before building the Docker image.
 
+
+
+
+
+
+
+
+
+\## Optional
+
+
+
+R1: The Nagios configuration checked for seed 18 instead of 11.
+
+
+
+Fix: I corrected the seed value to 11 and fixed the quotation marks in optional/bytown.cfg.
+
+
+
+
+
+
+
+
+
+
+
 &#x09;
 
