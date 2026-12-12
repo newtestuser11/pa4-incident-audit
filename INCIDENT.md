@@ -240,5 +240,15 @@ Fix: I corrected the seed value to 11 and fixed the quotation marks in optional/
 
 
 
+R2: Entry 65 used single quotation marks instead of double quotation marks.
+
+
+
+Fix: I replaced the single quotation marks with double quotation marks in optional/events.ndjson to make the JSON valid.
+
+
+
+
+
 &#x09;
 
